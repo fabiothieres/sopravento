@@ -48,7 +48,8 @@ h1 .inline-photo { display: inline-block; width: .86em; height: .42em; margin: 0
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 25px; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 23px; min-height: 54px; padding: 0 22px; border: 1px solid transparent; font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; transition: transform .35s cubic-bezier(.2, .7, .2, 1), color .3s, background .3s; }
 .button:hover { transform: translateY(-4px); }
-.button span { font-size: 18px; font-weight: 400; line-height: 0; }
+.button-icon { display: inline-flex; width: 15px; height: 15px; }
+.button-icon svg, .product-tile .discover svg { width: 100%; height: 100%; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.7; }
 .button-dark { color: #fff; background: var(--ink); }
 .button-dark:hover { background: #34574e; }
 .button-light { color: var(--ink); background: transparent; border-color: var(--ink); }
@@ -85,7 +86,8 @@ em { color: var(--clay); font-style: italic; }
 .product-tile:hover .product-tile-content, .product-tile:focus-within .product-tile-content { transform: translateY(0); }
 .product-tile small { display: block; margin-bottom: 8px; color: rgba(255, 255, 255, .78); font-size: 9px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
 .product-tile h3 { margin: 0; font-size: clamp(1.55rem, 2.3vw, 2.7rem); line-height: .92; letter-spacing: -.05em; }
-.product-tile .discover { display: grid; flex: 0 0 auto; place-items: center; width: 34px; height: 34px; border: 1px solid rgba(255,255,255,.7); border-radius: 50%; font-size: 18px; transition: background .3s, color .3s; }
+.product-tile .discover { display: grid; flex: 0 0 auto; place-items: center; width: 34px; height: 34px; border: 1px solid rgba(255,255,255,.7); border-radius: 50%; transition: background .3s, color .3s; }
+.product-tile .discover svg { width: 15px; height: 15px; }
 .product-tile:hover .discover { color: var(--ink); background: var(--paper); }
 .tile-1 { grid-column: span 2; grid-row: span 2; }
 .tile-2, .tile-3 { grid-column: span 2; }
@@ -188,7 +190,8 @@ em { color: var(--clay); font-style: italic; }
   .product-tile-content { padding: 15px; transform: none; }
   .product-tile small { margin-bottom: 5px; font-size: 7px; }
   .product-tile h3, .tile-1 h3 { font-size: clamp(1.4rem, 7vw, 2.15rem); }
-  .product-tile .discover { width: 27px; height: 27px; font-size: 14px; }
+  .product-tile .discover { width: 27px; height: 27px; }
+  .product-tile .discover svg { width: 12px; height: 12px; }
   .wind-track { font-size: 22px; }
   .scene, .scene-reverse { grid-template-columns: 1fr; gap: 22px; }
   .scene-reverse .scene-image { order: 0; }

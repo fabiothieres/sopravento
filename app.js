@@ -60,7 +60,7 @@ function renderProducts() {
       <img src="${product.image}" alt="${product.alt}" loading="lazy" />
       <div class="product-tile-content">
         <div><small>${product.description}</small><h3>${product.name}</h3></div>
-        <a class="discover" href="${whatsappLink(product.message)}" target="_blank" rel="noreferrer" aria-label="Perguntar sobre ${product.name} no WhatsApp">↗</a>
+        <a class="discover" href="${whatsappLink(product.message)}" target="_blank" rel="noreferrer" aria-label="Perguntar sobre ${product.name} no WhatsApp"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" /></svg></a>
       </div>
     </article>
   `).join("");
