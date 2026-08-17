@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Sopra Vento: cosméticos naturais, velas aromáticas e rituais de bem-estar artesanais em Florianópolis e região." />
+    <meta name="theme-color" content="#f4eee4" />
+    <meta property="og:title" content="Sopra Vento | Rituais que perfumam a casa e acalmam o dia" />
+    <meta property="og:description" content="Produtos artesanais para momentos de bem-estar, feitos em Florianópolis." />
+    <meta property="og:image" content="assets/vela-massagem.webp" />
+    <meta property="og:type" content="website" />
+    <title>Sopra Vento | Rituais para a casa e para você</title>
+    <link rel="preconnect" href="https://api.fontshare.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,600,700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="shortcut icon" href="assets/logo.png" type="image/x-icon">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+    <header class="site-header" id="topo">
+      <nav class="nav shell" aria-label="Navegação principal">
+        <a class="brand" href="#topo" aria-label="Sopra Vento, início">
+          <span class="brand-logo"><img src="assets/logo.png" alt="" /></span>
+          <span>Sopra<br />Vento</span>
+        </a>
+        <div class="nav-links">
+          <a href="#colecao">Coleção</a>
+          <a href="#rituais">O sentir</a>
+          <a href="#instagram">Instagram</a>
+        </div>
+        <a class="nav-contact js-whatsapp" data-message="Olá, vim pelo site da Sopra Vento e gostaria de conhecer a coleção." href="https://api.whatsapp.com/send?phone=554891499033" target="_blank" rel="noreferrer">Conversar</a>
+      </nav>
+    </header>
+
+    <main id="conteudo" class="page-shell">
+      <section class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow">Feito em Florianópolis, para os seus momentos</p>
+          <h1 id="hero-title">Quando a casa respira, você também.</h1>
+          <p class="hero-description">Aromas, texturas e pequenos rituais feitos à mão para trazer mais presença ao seu dia.</p>
+          <div class="hero-actions">
+            <a class="button button-dark js-whatsapp" data-message="Olá, vim pelo site da Sopra Vento e gostaria de falar sobre os produtos." href="https://api.whatsapp.com/send?phone=554891499033" target="_blank" rel="noreferrer">Falar no WhatsApp <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#colecao">Conhecer a coleção <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-visual" data-hero-media>
+          <div class="hero-image-wrap">
+            <img src="assets/vela-ritual.jpg" alt="Velas Sopra Vento, essência e incensário em composição de ritual" fetchpriority="high" />
+          </div>
+          <p class="hero-caption"><span></span> O tempo desacelera por aqui</p>
+          <div class="hero-orbit hero-orbit-one" aria-hidden="true"></div>
+          <div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="breath-copy shell" aria-labelledby="intro-title">
+        <div class="vertical-note" aria-hidden="true">leve como o vento</div>
+        <div>
+          <p class="eyebrow" data-reveal>Um convite para estar</p>
+          <h2 id="intro-title" data-reveal>O cuidado mora nas coisas <em>simples.</em></h2>
+        </div>
+        <p class="intro-text" data-reveal>Na Sopra Vento, cada aroma encontra seu ritmo: o da luz entrando pela janela, o do banho sem pressa, o de uma casa que acolhe quem chega.</p>
+      </section>
+
+      <section class="collection shell" id="colecao" aria-labelledby="collection-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-reveal>Para perfumar, cuidar, presentear</p>
+            <h2 id="collection-title" data-reveal>Pequenos gestos. <em>Grandes pausas.</em></h2>
+          </div>
+          <p data-reveal>Uma coleção que acompanha o que sua rotina pede: presença, toque e uma dose boa de bem-estar.</p>
+        </div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="wind-line" aria-label="Palavras que definem Sopra Vento">
+        <div class="wind-track" aria-hidden="true">
+          <span>casa em calma</span><i></i><span>feito à mão</span><i></i><span>cheiro de abraço</span><i></i><span>natureza por perto</span><i></i>
+          <span>casa em calma</span><i></i><span>feito à mão</span><i></i><span>cheiro de abraço</span><i></i><span>natureza por perto</span><i></i>
+        </div>
+      </section>
+
+      <section class="sensory shell" id="rituais" aria-labelledby="sensory-title">
+        <div class="sensory-title" data-story-title>
+          <p class="eyebrow">Não é só sobre o produto</p>
+          <h2 id="sensory-title">É sobre como <em>você se sente</em> quando tudo encontra seu lugar.</h2>
+          <a class="text-link" href="#contato">Criar meu momento <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="sensory-scenes">
+          <article class="scene" data-scene>
+            <div class="scene-image" data-media><img src="assets/vela-massagem.webp" alt="Vela de massagem Sopra Vento em cenário iluminado e acolhedor" loading="lazy" /></div>
+            <div class="scene-copy"><span>01</span><h3>Luz baixa, aroma suave, <em>um pouco menos de pressa.</em></h3><p>Para terminar o dia com a casa perfumada e a mente mais quieta.</p></div>
+          </article>
+          <article class="scene scene-reverse" data-scene>
+            <div class="scene-image" data-media><img src="assets/espuma-creme.png" alt="Condicionador sólido Sopra Vento com embalagem de tecido natural" loading="lazy" /></div>
+            <div class="scene-copy"><span>02</span><h3>Texturas naturais que fazem do cuidado <em>um ritual.</em></h3><p>Escolhas feitas para acompanhar a sua rotina de um jeito leve e sensorial.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="values shell" aria-labelledby="values-title">
+        <div class="values-intro">
+          <p class="eyebrow" data-reveal>A marca em cada detalhe</p>
+          <h2 id="values-title" data-reveal>Uma beleza que não pede atenção. <em>Ela permanece.</em></h2>
+        </div>
+        <div class="value-list">
+          <article data-reveal><span>01</span><h3>Feito em pequenos lotes</h3><p>O tempo de fazer parte do cuidado que chega até você.</p></article>
+          <article data-reveal><span>02</span><h3>Inspirado pela natureza</h3><p>Botânicos, texturas e aromas que conversam com o cotidiano.</p></article>
+          <article data-reveal><span>03</span><h3>Para momentos reais</h3><p>Uma pausa no meio da rotina, um presente, uma casa mais sua.</p></article>
+        </div>
+      </section>
+
+      <section class="instagram shell" id="instagram" aria-labelledby="instagram-title">
+        <div class="instagram-grid">
+          <a class="insta-photo insta-photo-one" href="https://www.instagram.com/sopra.vento/" target="_blank" rel="noreferrer"><img src="assets/espuma-facial.webp" alt="Espuma Facial Sopra Vento com ingredientes naturais" loading="lazy" /></a>
+          <div class="instagram-copy" data-reveal>
+            <p class="eyebrow">Continue pelo Instagram</p>
+            <h2 id="instagram-title">O que nasce por aqui também <em>passa por lá.</em></h2>
+            <p>Novidades, bastidores e as pequenas inspirações que fazem parte do universo Sopra Vento.</p>
+            <a class="button button-light" href="https://www.instagram.com/sopra.vento/" target="_blank" rel="noreferrer">Seguir @sopra.vento <span aria-hidden="true">↗</span></a>
+          </div>
+          <a class="insta-photo insta-photo-two" href="https://www.instagram.com/sopra.vento/" target="_blank" rel="noreferrer"><img src="assets/bruma.png" alt="Bruma corporal Sopra Vento em frasco escuro" loading="lazy" /></a>
+        </div>
+      </section>
+
+      <section class="closing" id="contato" aria-labelledby="closing-title">
+        <img class="closing-background" src="assets/vela-massagem.webp" alt="" loading="lazy" />
+        <div class="closing-overlay"></div>
+        <div class="closing-content shell" data-reveal>
+          <p class="eyebrow">Seu próximo ritual começa aqui</p>
+          <h2 id="closing-title">Deixe o vento levar o dia. <em>O resto fica.</em></h2>
+          <p>Conte o que você procura e encontramos juntos um aroma para o seu momento.</p>
+          <a class="button button-cream js-whatsapp" data-message="Olá, vim pelo site da Sopra Vento e gostaria de receber ajuda para escolher um produto." href="https://api.whatsapp.com/send?phone=554891499033" target="_blank" rel="noreferrer">Conversar no WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer shell">
+      <a class="brand brand-footer" href="#topo" aria-label="Voltar ao início"><span class="brand-logo"><img src="assets/logo.png" alt="" /></span><span>Sopra<br />Vento</span></a>
+      <p>Cosméticos naturais e rituais artesanais.<br />Grande Florianópolis, Brasil.</p>
+      <div class="footer-links"><a href="https://www.instagram.com/sopra.vento/" target="_blank" rel="noreferrer">Instagram</a><a class="js-whatsapp" data-message="Olá, vim pelo site da Sopra Vento." href="https://api.whatsapp.com/send?phone=554891499033" target="_blank" rel="noreferrer">WhatsApp</a></div>
+    </footer>
+  </body>
+</html>
